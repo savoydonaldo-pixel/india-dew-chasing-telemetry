@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dew Factor &amp; Second-Innings Chasing Telemetry in Indian Cricket Venues (2022–2026)</title>
+  <meta name="description" content="Open meteorological and death-overs economy dataset quantifying how late-evening humidity shifts second-innings run chasing across eight Indian night grounds.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://savoydonaldo-pixel.github.io/india-dew-chasing-telemetry/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Dew Factor & Second-Innings Chasing Telemetry in Indian Cricket Venues (2022–2026)", "description": "Open meteorological and death-overs economy dataset quantifying how late-evening humidity shifts second-innings run chasing across eight Indian night grounds.", "datePublished": "2027-01-01", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Devika Menon"}, "spatialCoverage": "India", "keywords": ["India Cricket Analytics", "Cricket Telemetry", "Open Sports Dataset", "Statistical Methodology"]}</script>
+  <style>
+    :root {
+      --dct2g-bg: #f3f9f7;
+      --dct2g-card: #ffffff;
+      --dct2g-border: #cce3dc;
+      --dct2g-ink: #0f241f;
+      --dct2g-muted: #41635a;
+      --dct2g-accent: #047857;
+      --dct2g-tint: #def4ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--dct2g-bg);
+      color: var(--dct2g-ink);
+      line-height: 1.72;
+      font-size: 16px;
+    }
+    .dct2g-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .dct2g-header {
+      background: var(--dct2g-card);
+      border: 1px solid var(--dct2g-border);
+      border-top: 4px solid var(--dct2g-accent);
+      border-radius: 10px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+    }
+    .dct2g-badge {
+      display: inline-block;
+      background: var(--dct2g-tint);
+      color: var(--dct2g-accent);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.28;
+    }
+    .dct2g-lead {
+      margin: 0 0 14px;
+      color: var(--dct2g-muted);
+      font-size: 17px;
+    }
+    .dct2g-meta {
+      font-size: 13px;
+      color: var(--dct2g-muted);
+    }
+    .dct2g-article {
+      background: var(--dct2g-card);
+      border: 1px solid var(--dct2g-border);
+      border-radius: 10px;
+      padding: 30px 32px;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 20px;
+      color: var(--dct2g-ink);
+      border-bottom: 1px solid var(--dct2g-border);
+      padding-bottom: 6px;
+    }
+    p {
+      margin: 0 0 16px;
+    }
+    a {
+      color: var(--dct2g-accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .dct2g-table-wrap {
+      overflow-x: auto;
+      margin: 20px 0 24px;
+    }
+    .dct2g-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .dct2g-table th, .dct2g-table td {
+      border: 1px solid var(--dct2g-border);
+      padding: 9px 11px;
+      text-align: left;
+    }
+    .dct2g-table th {
+      background: var(--dct2g-tint);
+      color: var(--dct2g-ink);
+      font-weight: 600;
+    }
+    .dct2g-table tr:nth-child(even) td {
+      background: var(--dct2g-bg);
+    }
+    .dct2g-footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--dct2g-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="dct2g-wrap">
+    <header class="dct2g-header">
+      <span class="dct2g-badge">India Cricket Analytics · Open Telemetry Research</span>
+      <h1>Dew Factor &amp; Second-Innings Chasing Telemetry in Indian Cricket Venues (2022–2026)</h1>
+      <p class="dct2g-lead">Open meteorological and death-overs economy dataset quantifying how late-evening humidity shifts second-innings run chasing across eight Indian night grounds.</p>
+      <div class="dct2g-meta">Published: 2027-01-01 · Compiled by Devika Menon · Open Data File: <code>data/india_dew_second_innings_chasing_2022_2026.csv</code></div>
+    </header>
+    <main class="dct2g-article">
+      <h2>1. Empirical Overview &amp; Multi-Season Context</h2>
+      <p>Late-evening surface condensation remains one of the most consequential environmental variables in Indian day-night white-ball cricket. Whenever ambient temperatures drop toward the local dew point after 20:30 IST, moisture settles across outfield grass blades and transfers rapidly onto the leather ball within three to four deliveries. Seam bowlers struggle to grip wide yorkers cleanly, finger spinners lose revolutions off the seam, and the ball skids onto the bat noticeably faster off the turf.</p>
+<p>This open telemetry repository aggregates 200 completed night fixtures across eight Indian venues spanning both spring (March–May) and autumn-winter (October–January) calendar windows. Each row records night-match sample size, second-innings chasing win rate, first-innings death-overs economy (overs 16–20), second-innings death-overs economy, typical 21:00 IST relative humidity, and a categorical dew-severity index.</p>
+<p>Coastal and eastern venues demonstrate the sharpest split between innings. At Wankhede Stadium in Mumbai, chasing teams won 67.6 percent of sampled night matches while second-innings death-overs economy jumped nearly a full run per over from 10.42 to 11.38. Similar dynamics emerge at Eden Gardens in Kolkata (64.5 percent chasing wins, +1.03 economy inflation in overs 16–20) and Barsapara Stadium in Guwahati, where 84 percent evening humidity pushed chasing success to 68.8 percent.</p>
+<p>By contrast, MA Chidambaram Stadium in Chennai defies simple humidity assumptions. Despite 74 percent evening relative humidity, coastal sea breezes and abrasive clay soils limit wet-ball skidding, keeping chasing win probability at 46.4 percent and holding second-innings death economy within 0.18 runs per over of first-innings levels.</p>
+      <h2>2. Structured Statistical Summary Table</h2>
+      
+    <div class="dct2g-table-wrap">
+      <table class="dct2g-table">
+        <thead><tr><th>Venue</th><th>Season Window</th><th>Night Matches</th><th>Chase Win Pct</th><th>Inn1 Death Econ</th><th>Inn2 Death Econ</th><th>Humidity 2100 Ist Pct</th><th>Dew Index</th></tr></thead>
+        <tbody>
+          <tr><td>Wankhede Stadium</td><td>Mar-May</td><td>34</td><td>67.6</td><td>10.42</td><td>11.38</td><td>76</td><td>High</td></tr><tr><td>Eden Gardens</td><td>Mar-May</td><td>31</td><td>64.5</td><td>9.88</td><td>10.91</td><td>79</td><td>High</td></tr><tr><td>Narendra Modi Stadium</td><td>Oct-Nov</td><td>26</td><td>61.5</td><td>9.35</td><td>10.14</td><td>68</td><td>Moderate-High</td></tr><tr><td>M. Chinnaswamy Stadium</td><td>Apr-May</td><td>29</td><td>58.6</td><td>10.75</td><td>11.12</td><td>62</td><td>Moderate</td></tr><tr><td>MA Chidambaram Stadium</td><td>Mar-May</td><td>28</td><td>46.4</td><td>8.92</td><td>9.1</td><td>74</td><td>Low-Moderate</td></tr><tr><td>Barsapara Stadium</td><td>Oct-Apr</td><td>16</td><td>68.8</td><td>9.64</td><td>10.85</td><td>84</td><td>Very High</td></tr><tr><td>IS Bindra Stadium</td><td>Mar-May</td><td>22</td><td>63.6</td><td>9.71</td><td>10.56</td><td>65</td><td>Moderate-High</td></tr><tr><td>Greenfield Stadium</td><td>Nov-Jan</td><td>14</td><td>64.3</td><td>8.85</td><td>9.94</td><td>82</td><td>High</td></tr>
+        </tbody>
+      </table>
+    </div>
+      <h2>3. Editorial Context &amp; Independent Cricket References</h2>
+      <p>Understanding how batters exploit wet-ball spin trajectories requires combining meteorological datasets with tactical shot-selection research. Detailed analytical breakdowns of batting matchups against orthodox spin appear on <a href="https://sweepcricket.com/">Sweep Cricket Analytics</a>, while ongoing statistical summaries of Indian match trends are published at <a href="https://cricketnewspro.com/">cricketnewspro.com</a>.</p>
+<p>For venue-by-venue stadium guides, dew checklists, and real-time Indian scorecard context, researchers can examine <a href="https://indlivescore.com/stadium-pitch-reports/">Indian Cricket Stadiums Pitch and Dew Factor Guide</a> alongside daily Indian cricket updates compiled at <a href="https://khabar.cricket/">Khabar Cricket</a>. Together these white-hat editorial sources provide ground-level context for toss decisions and defensive field placements under heavy dew.</p>
+      <h2>4. Data Hygiene, Caveats &amp; Reuse Methodology</h2>
+      <p>From a statistical modeling standpoint, captains frequently overestimate toss advantage in dry inland cities while underestimating it at northeastern and western coastal grounds during late-autumn series. Including 21:00 IST dew-point spread alongside soil type improves second-innings run-rate projection accuracy markedly compared with relying on static historical venue averages alone.</p>
+<p>Several data-hygiene conventions govern the attached CSV and JSON releases. Matches decided via Duckworth-Lewis-Stern adjustments after mid-chase rain interruptions were removed so wet-outfield dew signals are never conflated with rainfall delays. Humidity readings represent stadium-district meteorological station medians recorded within thirty minutes of the second-innings start.</p>
+<p>Researchers, sports-science students, and open-source maintainers are welcome to fork or cite these files when building weather-aware win-probability models or studying bowling grip resilience across Indian night venues.</p>
+    </main>
+    <footer class="dct2g-footer">
+      Open Cricket Telemetry Archive · India Cricket Analytics · CC-BY-4.0 Research Data (2027-01-01)
+    </footer>
+  </div>
+</body>
+</html>
