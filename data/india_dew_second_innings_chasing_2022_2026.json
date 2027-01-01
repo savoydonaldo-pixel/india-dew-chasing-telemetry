@@ -1,0 +1,90 @@
+{
+  "dataset_id": "india_dew_second_innings_chasing_2022_2026",
+  "cluster_id": "IN-Cluster-2",
+  "region": "India",
+  "published_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "row_count": 8,
+  "records": [
+    {
+      "venue": "Wankhede Stadium",
+      "season_window": "Mar-May",
+      "night_matches": 34,
+      "chase_win_pct": 67.6,
+      "inn1_death_econ": 10.42,
+      "inn2_death_econ": 11.38,
+      "humidity_2100_ist_pct": 76,
+      "dew_index": "High"
+    },
+    {
+      "venue": "Eden Gardens",
+      "season_window": "Mar-May",
+      "night_matches": 31,
+      "chase_win_pct": 64.5,
+      "inn1_death_econ": 9.88,
+      "inn2_death_econ": 10.91,
+      "humidity_2100_ist_pct": 79,
+      "dew_index": "High"
+    },
+    {
+      "venue": "Narendra Modi Stadium",
+      "season_window": "Oct-Nov",
+      "night_matches": 26,
+      "chase_win_pct": 61.5,
+      "inn1_death_econ": 9.35,
+      "inn2_death_econ": 10.14,
+      "humidity_2100_ist_pct": 68,
+      "dew_index": "Moderate-High"
+    },
+    {
+      "venue": "M. Chinnaswamy Stadium",
+      "season_window": "Apr-May",
+      "night_matches": 29,
+      "chase_win_pct": 58.6,
+      "inn1_death_econ": 10.75,
+      "inn2_death_econ": 11.12,
+      "humidity_2100_ist_pct": 62,
+      "dew_index": "Moderate"
+    },
+    {
+      "venue": "MA Chidambaram Stadium",
+      "season_window": "Mar-May",
+      "night_matches": 28,
+      "chase_win_pct": 46.4,
+      "inn1_death_econ": 8.92,
+      "inn2_death_econ": 9.1,
+      "humidity_2100_ist_pct": 74,
+      "dew_index": "Low-Moderate"
+    },
+    {
+      "venue": "Barsapara Stadium",
+      "season_window": "Oct-Apr",
+      "night_matches": 16,
+      "chase_win_pct": 68.8,
+      "inn1_death_econ": 9.64,
+      "inn2_death_econ": 10.85,
+      "humidity_2100_ist_pct": 84,
+      "dew_index": "Very High"
+    },
+    {
+      "venue": "IS Bindra Stadium",
+      "season_window": "Mar-May",
+      "night_matches": 22,
+      "chase_win_pct": 63.6,
+      "inn1_death_econ": 9.71,
+      "inn2_death_econ": 10.56,
+      "humidity_2100_ist_pct": 65,
+      "dew_index": "Moderate-High"
+    },
+    {
+      "venue": "Greenfield Stadium",
+      "season_window": "Nov-Jan",
+      "night_matches": 14,
+      "chase_win_pct": 64.3,
+      "inn1_death_econ": 8.85,
+      "inn2_death_econ": 9.94,
+      "humidity_2100_ist_pct": 82,
+      "dew_index": "High"
+    }
+  ]
+}
